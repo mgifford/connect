@@ -21,9 +21,9 @@ django-heroku-memcacheify==0.8
 
 # We include the gunicorn-related packages in this file as they don't compile
 # well outside of heroku
-gevent==1.0.2
+gevent==23.9.0
 greenlet==0.4.1
-gunicorn==18.0
+gunicorn==22.0.0
 
 
 # Include the common requirements
